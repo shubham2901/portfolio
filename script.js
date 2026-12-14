@@ -49,6 +49,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const canvas = document.getElementById('hero-particles');
     if (canvas) {
         const ctx = canvas.getContext('2d');
+        const particleRGB = (getComputedStyle(document.documentElement).getPropertyValue('--particle-rgb') || '129, 140, 248').trim();
         let particles = [];
 
         function resizeCanvas() {
@@ -80,7 +81,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
 
             draw() {
-                ctx.fillStyle = `rgba(129, 140, 248, ${this.opacity})`; // Indigo accent
+                ctx.fillStyle = `rgba(${particleRGB}, ${this.opacity})`; // Theme accent
                 ctx.beginPath();
                 ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
                 ctx.fill();
