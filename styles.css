@@ -1,15 +1,20 @@
 :root {
     /* Color Palette */
-    --color-bg: #0f172a;
-    --color-surface: #1e293b;
-    --color-text: #f8fafc;
+    --color-bg: #0a0e1a;
+    --color-bg-alt: #0e1424;
+    --color-surface: #131a2b;
+    --color-border: rgba(148, 163, 184, 0.12);
+    --color-text: #f1f5f9;
     --color-text-muted: #94a3b8;
 
-    --color-primary: #2563eb;
-    /* Deep Blue */
-    --color-secondary: #7c3aed;
-    /* Purple */
+    --color-primary: #6366f1;
+    /* Indigo */
+    --color-primary-hover: #4f46e5;
+    --color-secondary: #22d3ee;
+    /* Cyan */
 
+    --color-accent-zluri: #2dd4bf;
+    /* Teal */
     --color-accent-allen: #a855f7;
     /* Purple */
     --color-accent-microsoft: #22c55e;
@@ -20,8 +25,10 @@
     /* Blue */
 
     /* Gradients */
-    --gradient-hero: linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #4c1d95 100%);
-    --gradient-text: linear-gradient(to right, #60a5fa, #a78bfa);
+    --gradient-hero: radial-gradient(ellipse at 20% 10%, rgba(99, 102, 241, 0.35) 0%, transparent 55%),
+        radial-gradient(ellipse at 85% 80%, rgba(34, 211, 238, 0.22) 0%, transparent 50%),
+        linear-gradient(160deg, #0a0e1a 0%, #141634 55%, #0a0e1a 100%);
+    --gradient-text: linear-gradient(90deg, #a5b4fc 0%, #67e8f9 100%);
 
     /* Spacing */
     --spacing-xs: 0.5rem;
@@ -116,13 +123,13 @@ img {
 .btn-primary {
     background-color: var(--color-primary);
     color: white;
-    box-shadow: 0 4px 14px 0 rgba(37, 99, 235, 0.39);
+    box-shadow: 0 4px 14px 0 rgba(99, 102, 241, 0.4);
 }
 
 .btn-primary:hover {
-    background-color: #1d4ed8;
+    background-color: var(--color-primary-hover);
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px 0 rgba(37, 99, 235, 0.23);
+    box-shadow: 0 6px 20px 0 rgba(99, 102, 241, 0.3);
 }
 
 .btn-icon-only {
@@ -149,7 +156,7 @@ img {
 }
 
 .header.scrolled {
-    background-color: rgba(15, 23, 42, 0.95);
+    background-color: rgba(10, 14, 26, 0.85);
     backdrop-filter: blur(10px);
     padding: 1rem 0;
     box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
@@ -288,13 +295,13 @@ img {
 
 .highlight-badge {
     display: inline-block;
-    background-color: rgba(37, 99, 235, 0.1);
+    background-color: rgba(99, 102, 241, 0.12);
     color: var(--color-primary);
     padding: 0.5rem 1rem;
     border-radius: 8px;
     font-weight: 600;
     margin-top: 1rem;
-    border: 1px solid rgba(37, 99, 235, 0.2);
+    border: 1px solid rgba(99, 102, 241, 0.25);
 }
 
 .about-image {
@@ -412,7 +419,8 @@ img {
     transition: transform var(--transition-medium), box-shadow var(--transition-medium);
     text-align: left;
     /* Reset text align for content */
-    border-top: 4px solid var(--card-accent);
+    border: 1px solid var(--color-border);
+    border-top: 3px solid var(--card-accent);
 }
 
 .company-card:hover {
@@ -456,7 +464,7 @@ img {
 
 /* Impact Stats */
 .impact-box {
-    background-color: rgba(15, 23, 42, 0.5);
+    background-color: rgba(10, 14, 26, 0.55);
     border-radius: 12px;
     padding: 1.5rem;
     margin-bottom: 1.5rem;
@@ -569,6 +577,7 @@ img {
 
 .case-card {
     background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
     border-radius: 16px;
     overflow: hidden;
     transition: transform var(--transition-medium);
@@ -580,7 +589,7 @@ img {
 
 .case-image {
     height: 200px;
-    background-color: #334155;
+    background: linear-gradient(135deg, #1e1b4b 0%, #0e3a4a 100%);
 }
 
 .case-content {
@@ -798,4 +807,52 @@ img {
     border-radius: 12px;
     margin: 2rem 0;
     text-align: center;
+}
+
+
+/* --- Refresh (Dec 2026) --- */
+.section-alt {
+    background-color: var(--color-bg-alt);
+}
+
+.company-logo-text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 1.5rem;
+    color: #0a0e1a;
+    background: linear-gradient(135deg, #2dd4bf 0%, #22d3ee 100%);
+}
+
+.case-image-art {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-weight: 800;
+    font-size: 1.75rem;
+    letter-spacing: 0.02em;
+}
+
+.case-image-ttt {
+    background: radial-gradient(circle at 30% 30%, rgba(34, 211, 238, 0.45), transparent 60%),
+        linear-gradient(135deg, #312e81 0%, #0f172a 100%);
+}
+
+.case-image-penfight {
+    background: radial-gradient(circle at 70% 30%, rgba(244, 114, 182, 0.4), transparent 60%),
+        linear-gradient(135deg, #4c1d95 0%, #0f172a 100%);
+}
+
+.skill-category {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 16px;
+    padding: 1.5rem;
+}
+
+::selection {
+    background: rgba(99, 102, 241, 0.45);
+    color: #fff;
 }

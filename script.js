@@ -80,7 +80,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
 
             draw() {
-                ctx.fillStyle = `rgba(168, 85, 247, ${this.opacity})`; // Using the purple accent color
+                ctx.fillStyle = `rgba(129, 140, 248, ${this.opacity})`; // Indigo accent
                 ctx.beginPath();
                 ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
                 ctx.fill();
