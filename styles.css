@@ -871,29 +871,6 @@ html[data-palette] h1, html[data-palette] h2, html[data-palette] h3, html[data-p
     letter-spacing: -0.02em;
 }
 
-/* Ice and ink: pale ice ground, deep ink text, hot pink accent */
-html[data-palette="ice"] {
-    --color-bg: #dff1f7;
-    --color-bg-alt: #cde8f1;
-    --color-surface: #ffffff;
-    --color-border: rgba(6, 34, 46, 0.12);
-    --color-text: #06222e;
-    --color-text-muted: #3e5c69;
-    --color-primary: #ff2e7e;
-    --color-primary-hover: #e01866;
-    --color-on-primary: #ffffff;
-    --color-secondary: #d81b66;
-    --gradient-text: linear-gradient(90deg, #06222e 0%, #ff2e7e 100%);
-    --gradient-hero: radial-gradient(circle at 85% 15%, rgba(255, 46, 126, 0.22) 0%, transparent 45%),
-        linear-gradient(180deg, #dff1f7 0%, #dff1f7 100%);
-    --pill-bg: rgba(6, 34, 46, 0.06);
-    --btn-soft: rgba(6, 34, 46, 0.08);
-    --header-bg: rgba(223, 241, 247, 0.9);
-    --impact-bg: #f1f9fc;
-    --particle-rgb: 255, 46, 126;
-    --color-accent-zluri: #0e9f8f;
-}
-
 /* Cobalt: cobalt hero band, white page, black text */
 html[data-palette="cobalt"] {
     --color-bg: #ffffff;
@@ -934,7 +911,6 @@ html[data-palette] .case-image-ttt { background: linear-gradient(135deg, #06222e
 html[data-palette] .case-image-penfight { background: linear-gradient(135deg, #ff2e7e 0%, #b3125a 100%); }
 html[data-palette="cobalt"] .case-image-ttt { background: linear-gradient(135deg, #0a0d18 0%, #2a3352 100%); }
 html[data-palette="cobalt"] .case-image-penfight, html[data-palette="cobalt"] .case-image { background: linear-gradient(135deg, #1240e0 0%, #0b2aa8 100%); }
-html[data-palette="ice"] .case-image { background: linear-gradient(135deg, #06222e 0%, #1a4b5e 100%); }
 
 /* ---------- Phone layout ---------- */
 @media (max-width: 768px) {
