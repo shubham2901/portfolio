@@ -1,4 +1,5 @@
-# Everyone, including search and AI crawlers, may read the whole site.
+# Everyone, including search engines and AI crawlers, may read the whole site.
+# A full plain-text profile of Shubham Gatkal for AI tools: https://shubhamgatkal.com/llms.txt
 User-agent: *
 Allow: /
 

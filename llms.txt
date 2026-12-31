@@ -1,28 +1,87 @@
 # Shubham Gatkal
 
-> Senior Product Manager and former software engineer. Has put AI into every product job: personalised search suggestions at Microsoft used by 250 million people, a homework grader at Allen that reads handwritten answers for 50,000 students, and a physics game built on his own with more than 40,000 players. Now at Zluri, owns how companies track the AI their teams run on, from Claude and Cursor to their own agents. Open to Senior and Lead PM roles in AI products and startups.
+> Shubham Gatkal is a Senior Product Manager who never quite stopped being an engineer. In eight years he has put AI into every product job he has had: personalised search suggestions at Microsoft used by 250 million people, a homework grader at Allen that reads handwritten answers for 50,000 students, and a physics game he built on his own that more than 40,000 people have installed. Now at Zluri, he owns how companies track the AI their teams run on, from Claude and Cursor to their own agents. He is open to Senior and Lead PM roles in AI products and startups.
 
-## Profile
+## In short
 
-- [Home page](https://shubhamgatkal.com/): Full career story, newest first, with project details.
-- [LinkedIn](https://www.linkedin.com/in/shubham-gatkal): Work history.
-- [GitHub](https://github.com/shubham2901): Code and side projects.
+- Name: Shubham Gatkal
+- Role: Senior Product Manager, Zluri (June 2026 to now)
+- Focus: AI products, LLM features, developer platforms and APIs, 0 to 1 launches
+- Experience: 8 years, first as a software developer, then as a product manager
+- Education: MBA, IIM Calcutta; B.Tech in Information Technology, College of Engineering Pune
+- Website: https://shubhamgatkal.com/
+- LinkedIn: https://www.linkedin.com/in/shubham-gatkal
+- GitHub: https://github.com/shubham2901
 - Email: shubhamgatkal2901@gmail.com
+- Photo: https://shubhamgatkal.com/shubham-gatkal.jpg
+
+## What makes him stand out
+
+- He is a rare mix: a product manager who still builds. He wrote Java and Python in production at Barclays, and today he ships working AI products on his own with Claude Code, Cursor, LangGraph and Gemini. PenFight, TTT and SpecBuilder were each built solo.
+- He has shipped AI at every scale. He worked on suggestions for 250 million people at Microsoft, AI tools for 50,000+ students at Allen, and enterprise AI tracking at Zluri for companies with 2,500 to 70,000 staff.
+- He measures his AI work properly, with golden datasets, eval harnesses and cost per call. At Zluri his LLM matching pipeline raised the share of charges matched to the right app from 54% to 86%, at about $0.18 per 1,000 rows.
+- He picks hard, early-stage work on purpose. He left a stable PM role at Microsoft to help start Allen's online learning business from nothing, and calls it the best decision he has made.
+- He gets recognised for it. Allen promoted him to Senior PM within his first year for running a messy 0 to 1 launch. Barclays named him in the top 5 of 180 graduates, and its CIO praised his AWS roadmap.
+- People love what he builds. Allen's live class product reached an NPS of 4.3 and became one of the top 3 features in the Allen app.
 
 ## Career
 
-- Zluri, Senior Product Manager (2026 to now): Owned AI consumption tracking end to end, launched Nov 2026; tracks token and credit spend across Claude, ChatGPT, Cursor and other AI platforms. Rebuilt spend-to-app matching as a retrieve-then-LLM pipeline on AWS Bedrock: recall (share of charges matched to the right app) rose from 54% to 86% and precision from 65% to 92%, at about $0.18 per 1,000 rows. Launched Zluri's MCP server, beta live with 8 customer orgs.
-- Allen Digital, Senior Product Manager (2023 to 2026): Built the live class platform from zero; weekly attendance grew from 55% to 75% against a 45% industry average, across 500+ partner schools. Shipped a multimodal homework grader (grading 80% faster, score variance down 37%), vision AI for in-class attention (+7%) and a churn model (87% accuracy) that raised weekly retention 6%. Promoted to Senior PM within the first year.
-- Microsoft, Product Manager 2, Search Platform (2021 to 2023): Owned search suggestions in Windows, Outlook, Teams and Edge for 250 million people; raised search success 1.8%. Owned the Suggestions API (6 enterprise contracts from a 42-customer preview), grew Edge address bar enterprise suggestions by 2.5M monthly users, and moved suggestions onto the device for 5x faster results.
-- Barclays Investment Bank, Software Developer (2017 to 2019): Built a deal platform used by 150 bankers to log over 1,000 M&A deals a month; planned the move to AWS across 14 modules, cutting costs 25%.
+### Zluri, Senior Product Manager (June 2026 to now)
 
-## Projects
+Zluri is a SaaS management and identity governance platform.
 
-- [PenFight](https://play.google.com/store/apps/details?id=com.penfight.game): Physics mobile game built solo with AI coding. 40,000+ installs, 10,000 monthly players.
-- [TTT (To The T)](https://github.com/shubham2901/TTT): 7-agent tool that checks an idea against competitors and gaps before you build, then hands spec files to coding agents. Published on npm.
-- SpecBuilder: LangGraph and Gemini tool that turns rough notes into a PRD.
+- AI consumption tracking: owned it end to end, from discovery to a November 2026 launch. It tracks token and credit spend across Claude, ChatGPT, Cursor and other AI platforms, not just seats. Discovery ran with 10 enterprise accounts of 2,500 to 70,000 staff.
+- LLM spend matching: rebuilt how every AI charge is matched to the right app and person, as a retrieve-then-LLM pipeline on AWS Bedrock (Model Luna) with a golden dataset and an eval harness. Recall (share of charges matched to the right app) rose from 54% to 86%. Precision rose from 65% to 92%. Cost is about $0.18 per 1,000 rows.
+- MCP server: launched Zluri's MCP server from idea to a beta live with 8 customer orgs, so IT teams can query their SaaS and AI data from the AI assistants they already use. Chose the first use cases and the security model with design partners.
 
-## Education
+### Allen Digital, Senior Product Manager (April 2023 to June 2026)
 
-- MBA, General Management, IIM Calcutta (2019 to 2021)
-- B.Tech, Information Technology, College of Engineering Pune (2013 to 2017)
+Joined as one of the first product people in Allen's new online learning business. Promoted from Product Manager to Senior PM in April 2024, within his first year.
+
+- Live class platform: built it from zero. Weekly attendance grew from 55% to 75% in two years, against a 45% industry average. Live class NPS reached 4.3, a top 3 feature in the Allen app.
+- Partner schools: scaled the class and test platform to 500+ partner schools.
+- In-house streaming: pitched and built cloud-native streaming to replace a third-party video vendor, cutting costs 50% while scaling to 1 lakh (100,000) concurrent users.
+- Multimodal homework grader: a GenAI evaluator that reads handwritten answers and diagrams, shipped to 50,000+ students. Grading time down 80%, score variance down 37%.
+- Vision AI in class: used Google MediaPipe to spot inactivity and cheating, raising attentiveness 7%.
+- Churn prediction: a model with 87% accuracy flagged at-risk students for outreach, raising weekly retention 6%.
+
+### Microsoft, Product Manager 2, Search Platform (June 2021 to April 2023)
+
+- Search suggestions: owned suggestions in Windows, Outlook, Teams and Edge. Raised search success 1.8% for 250 million monthly users using search history, with full privacy compliance.
+- Suggestions API: conceived and owned the API that lets outside developers power search boxes with Microsoft files and links. A 42-customer enterprise preview turned into 6 contracts.
+- Edge address bar: brought enterprise suggestions into Edge, adding 2.5 million monthly users (25% growth).
+- Embedded Search Box: took it to 50,000+ Microsoft 365 developers and admins, growing monthly users 10%.
+- On-device ML: moved the suggestions backend to edge inference with offline support, making suggestions 5x faster. Aligned 5 teams on the rebuild.
+
+### Barclays Investment Bank, Software Developer (July 2017 to May 2019)
+
+- Built a deal platform that 150 bankers used to log over 1,000 M&A deals a month.
+- Planned the bank's move to AWS across 14 modules, cutting costs 25%. Praised by the Barclays CIO for the AWS roadmap.
+- Top 5 of 180, Outstanding Graduate Award.
+
+## Projects built on his own
+
+- [PenFight](https://play.google.com/store/apps/details?id=com.penfight.game): a physics mobile game built solo with AI coding (Matter.js, Capacitor). 40,000+ installs and 10,000 monthly players.
+- [TTT (To The T)](https://github.com/shubham2901/TTT): a 7-agent tool that checks an idea against competitors and gaps before you build, mining Reddit and app reviews, then hands 3 spec files to coding agents. Published on npm for Claude Code, Cursor and Windsurf.
+- SpecBuilder: uses LangGraph and Gemini to turn rough notes into a PRD, with a Socratic engine that surfaces the unknowns.
+
+## Recognition
+
+- Promoted to Senior PM within his first year at Allen (April 2024).
+- Top 5 of 180, Outstanding Graduate Award, Barclays.
+- Praised by the Barclays CIO for the AWS roadmap.
+- Campus finalist, Microsoft PM Engage (1 of 120 teams).
+
+## Leadership outside work
+
+- Co-founder and Marketing Head, Product Management and Technology Club, IIM Calcutta.
+- Marketing and PR Head, TEDx IIM Calcutta.
+- Founder, Paakhi, an NGO for girl empowerment.
+
+## Skills
+
+Product strategy, 0 to 1 launches, AI and LLM products, LLM evals, RAG, agentic workflows, MCP, API and developer platforms, search and personalisation, experimentation and A/B tests, user research, Java, Python, SQL, AWS.
+
+## Roles he is looking for
+
+Senior or Lead Product Manager roles in AI products and startups. Best fit: teams building LLM or agent products where the PM must understand the model, the evals and the cost, and still ship fast.
