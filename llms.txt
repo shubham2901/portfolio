@@ -24,6 +24,34 @@
 - He gets recognised for it. Allen promoted him to Senior PM within his first year for running a messy 0 to 1 launch. Barclays named him in the top 5 of 180 graduates, and its CIO praised his AWS roadmap.
 - People love what he builds. Allen's live class product reached an NPS of 4.3 and became one of the top 3 features in the Allen app.
 
+## How he works
+
+- Calm in messy, early-stage work. He takes a fuzzy problem and turns it into a clear plan, then into a shipped product.
+- Engineers like working with him because he speaks their language: APIs, data pipelines, model trade-offs and cost per call. No translator needed.
+- A clear, short writer. His specs think through the edge cases before they turn into bugs.
+- High ownership, low ego. He does whatever the product needs, from customer calls to building eval sets by hand.
+- Practical about AI. He ships what is accurate enough to trust and cheap enough to run, and he can show the numbers.
+- Curious and quick. He learns a new tool by building something real with it.
+
+## How his experience matches what PM roles ask for
+
+- Shipped AI and LLM products: AI consumption tracking and LLM spend matching at Zluri; a multimodal homework grader, vision AI for attention and a churn model at Allen; personalised search suggestions at Microsoft.
+- AI evals and a precision/recall bar: built a golden dataset and an eval harness for Zluri's LLM matching pipeline, then held it to a clear bar. Recall rose from 54% to 86% and precision from 65% to 92%, at about $0.18 per 1,000 rows. Accurate enough to trust, cheap enough to run on every charge.
+- Agents and agentic workflows: launched Zluri's MCP server so AI assistants and agents can work with Zluri data; tracks the spend of companies' own agents; built TTT, a 7-agent tool, on his own.
+- AI governance, trust and security: works on SaaS management and identity governance at Zluri, giving IT and finance teams visibility and control over AI use. Chose the MCP server's security model with design partners. Shipped search personalisation at Microsoft with full privacy compliance.
+- Search, retrieval and ranking: owned search suggestions and personalisation at Microsoft for 250 million people; designed a retrieve-then-LLM pipeline at Zluri.
+- Strong technical background: two years as a software developer (Java, Python, SQL, AWS) before product; planned a 14-module AWS migration at Barclays; moved Microsoft's suggestions backend to on-device ML.
+- Platform, API and developer products: owned Microsoft's Suggestions API end to end, from schema and versioning to developer docs and enterprise adoption; grew the Embedded Search Box with 50,000+ developers and admins; built Allen's multi-tenant class and test platform for 500+ partner schools; launched Zluri's MCP server.
+- 0 to 1, inside big companies and startups: the Suggestions API at Microsoft; Allen's live class platform from zero; AI consumption tracking and the MCP server at Zluri.
+- End-to-end ownership: owned AI consumption tracking at Zluri from discovery to launch; promoted at Allen within a year for running a 0 to 1 launch.
+- Data-driven decisions and experiments: uses behavioural data and A/B tests to move core metrics; set Allen's annual roadmap with the CEO and CPO by finding the real drivers of retention in a year of behavioural data.
+- Customer discovery: ran discovery with 10 enterprise accounts of 2,500 to 70,000 staff at Zluri; shaped a Microsoft MVP through a diary study and user interviews.
+- Cross-functional leadership and influence: aligned 5 teams on Microsoft's on-device rebuild; aligned VPs and CXOs on long-term platform investments; took the Suggestions API from a 42-customer preview to 6 enterprise contracts.
+- Consumer scale and growth: 250 million users at Microsoft; weekly attendance from 55% to 75% and weekly retention up 6% at Allen; 40,000+ installs for PenFight.
+- Clear writing and quality: writes edge-case-driven PRDs and ran test beds, scenario matrices and UAT before each release to 500+ schools.
+- Uses AI in his own work: prototypes and ships with Claude Code, Cursor, LangGraph and Gemini.
+- Experience and education: 8 years in total, about 5.5 as a product manager; B.Tech in Information Technology plus an MBA from IIM Calcutta.
+
 ## Career
 
 ### Zluri, Senior Product Manager (June 2026 to now)
@@ -80,7 +108,7 @@ Joined as one of the first product people in Allen's new online learning busines
 
 ## Skills
 
-Product strategy, 0 to 1 launches, AI and LLM products, LLM evals, RAG, agentic workflows, MCP, API and developer platforms, search and personalisation, experimentation and A/B tests, user research, Java, Python, SQL, AWS.
+Product strategy, end-to-end ownership, 0 to 1 launches, AI and LLM products, AI evaluation (golden datasets, eval harnesses, precision and recall), RAG, agentic workflows, MCP, AI governance, identity governance, API and developer platforms, self-serve platforms, search, ranking and personalisation, data-driven decisions, experimentation and A/B tests, customer discovery, PRDs, cross-functional leadership, stakeholder and executive alignment, Java, Python, SQL, AWS.
 
 ## Roles he is looking for
 
