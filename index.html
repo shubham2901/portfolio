@@ -1,591 +1,190 @@
 <!DOCTYPE html>
-<html lang="en" data-palette="cobalt">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#0a0e1a">
+    <meta name="theme-color" content="#f2ead6">
 
-    <!-- SEO Meta Tags -->
-    <title>Shubham Gatkal | Senior Product Manager | AI Products, Agents & B2B SaaS</title>
+    <title>Shubham Gatkal | Senior Product Manager | AI Products</title>
     <meta name="description"
-        content="Shubham Gatkal is a Senior Product Manager building AI products, from LLM pipelines and AI agents to B2B SaaS. 8 years taking products from 0 to 1 and scaling to 250M+ MAU. IIM Calcutta MBA, ex-Microsoft, now at Zluri.">
-    <meta name="keywords"
-        content="Senior Product Manager, AI Product Manager, LLM, AI agents, MCP, B2B SaaS, EdTech, IIM Calcutta, Microsoft, Allen, Zluri, Shubham Gatkal">
+        content="Shubham Gatkal is a Senior Product Manager who never quite stopped being an engineer. AI at Microsoft, Allen and now Zluri, plus AI projects built on his own.">
     <meta name="author" content="Shubham Gatkal">
 
-    <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://shubhamgatkal.com/">
     <meta property="og:title" content="Shubham Gatkal | Senior Product Manager">
     <meta property="og:description"
-        content="Senior PM building AI products, from LLM pipelines and AI agents to B2B SaaS. 0 to 1 launches scaled to 250M+ MAU.">
-
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://shubhamgatkal.com/">
+        content="A product manager who never quite stopped being an engineer. AI at Microsoft, Allen and Zluri.">
+    <meta property="twitter:card" content="summary">
     <meta property="twitter:title" content="Shubham Gatkal | Senior Product Manager">
     <meta property="twitter:description"
-        content="Senior PM building AI products, from LLM pipelines and AI agents to B2B SaaS.">
+        content="A product manager who never quite stopped being an engineer. AI at Microsoft, Allen and Zluri.">
 
-    <!-- Favicon -->
     <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="favicon.png">
     <link rel="apple-touch-icon" href="favicon.png">
 
-    <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Petrona:ital,wght@0,400;0,500;1,400&family=Public+Sans:wght@400;500&display=swap"
         rel="stylesheet">
-    <!-- Ionicons for icons -->
-    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
-    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-    <header class="header">
-        <nav class="nav container">
-            <ul class="nav-links">
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#experience" class="nav-link">Experience</a></li>
-                <li><a href="#case-studies" class="nav-link">Case Studies</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+    <!--
+      HOW TO EDIT THIS PAGE
+      - Each section is a <section class="sec">. The paragraph text lives in <p class="p">.
+      - A clickable phrase is <span class="k" role="button" tabindex="0" data-card="ID">phrase</span>.
+      - The card it opens is the <template id="ID"> right below that paragraph.
+        Each row in a card is a <div class="bk"> with a big number (.num), a title (b) and a line.
+      - Add an optional link inside a row with <a class="lk" href="...">Label →</a>.
+    -->
+    <main class="page" id="page">
 
-    <main>
-        <!-- Hero Section -->
-        <section id="hero" class="hero">
-            <canvas id="hero-particles"></canvas>
-            <div class="container hero-content">
-                <h1 class="hero-title">Shubham Gatkal</h1>
-                <h2 class="hero-subtitle text-gradient">Senior Product Manager | AI Products • Agents • B2B SaaS</h2>
-                <div class="hero-education">IIM Calcutta MBA | Ex-Microsoft | AI Builder</div>
-                <p class="hero-tagline">8 years taking AI products from 0 to 1 and scaling them to 250M+ MAU.
-                    Now building AI governance and security at Zluri.</p>
-                <div class="hero-buttons">
-                    <a href="#experience" class="btn btn-primary">
-                        View Experience
-                        <ion-icon name="arrow-down-outline"></ion-icon>
-                    </a>
-                    <a href="https://www.linkedin.com/in/shubham-gatkal" target="_blank" class="btn btn-icon-only">
-                        <ion-icon name="logo-linkedin"></ion-icon>
-                    </a>
-                    <a href="mailto:shubhamgatkal2901@gmail.com" class="btn btn-icon-only">
-                        <ion-icon name="mail-outline"></ion-icon>
-                    </a>
-                </div>
-            </div>
+        <header class="top">
+            <h1 class="name">Shubham Gatkal</h1>
+            <div class="role">Senior PM · AI products</div>
+            <nav class="links" aria-label="Contact">
+                <a href="https://www.linkedin.com/in/shubham-gatkal" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="mailto:shubhamgatkal2901@gmail.com">Email</a>
+                <a href="https://github.com/shubham2901" target="_blank" rel="noopener">GitHub</a>
+            </nav>
+        </header>
+
+        <!-- INTRO (locked) -->
+        <section class="sec intro">
+            <p class="p">I’m a product manager who never quite stopped being an engineer. I’ve put AI into every
+                product job I’ve had: at Microsoft, personalised search suggestions used by 250 million people; at
+                Allen, a homework grader that reads handwritten answers for 50,000 students; and, on my own, a physics
+                game loved by more than 40,000 players. Now at Zluri, I own how companies track the AI their teams run
+                on, from Claude and Cursor to their own agents.</p>
         </section>
 
-        <!-- About Section -->
-        <section id="about" class="section">
-            <div class="container">
-                <div class="about-grid">
-                    <div class="about-text">
-                        <h2 class="section-title">About Me</h2>
-                        <p>I am a Senior Product Manager who started as a developer at Barclays, picked up an MBA at IIM
-                            Calcutta, and has since shipped search to 250M+ users at Microsoft, built Allen's AI-powered
-                            live learning platform from 0 to 1, and now owns AI consumption tracking and the MCP server
-                            at Zluri.</p>
-                        <p>I turn LLMs, vision models and AI agents into products people use every day, and I own them
-                            end to end: discovery with customers, evals, launch and scale. I also build hands-on with
-                            Claude Code and Cursor, which is how I shipped TTT, SpecBuilder and PenFight on my own.</p>
-
-                    </div>
-                    <div class="about-image">
-                        <!-- Placeholder for professional image -->
-                        <img src="https://res.cloudinary.com/dwnrhiokb/image/upload/v1766125516/Gemini_Generated_Image_vd7teevd7teevd7t_knssaw.png"
-                            alt="Shubham Gatkal"
-                            style="width:100%; height:100%; object-fit:cover; border-radius: 20px;">
-                    </div>
-                </div>
-            </div>
+        <!-- ZLURI (draft) -->
+        <section class="sec">
+            <div class="lb">Now · Zluri, 2026</div>
+            <p class="p">AI doesn’t bill like normal software. The bills are huge, and they come in tokens and credits,
+                not seats, so the old way of counting tells companies very little. So I built <span class="k" role="button" tabindex="0" data-card="z-measure">a new way to measure AI use</span>. For that to be right, every charge has
+                to land on the right app and person, so I <span class="k" role="button" tabindex="0" data-card="z-match">rebuilt the matching
+                    with an LLM</span>. And because admins want this to run without them, I launched <span class="k" role="button" tabindex="0"
+                    data-card="z-mcp">our MCP server</span>, so their AI assistants can work with Zluri
+                directly.</p>
+            <template id="z-measure">
+                <div class="bk"><div class="num">Nov 2026</div><div class="bt"><b>AI consumption tracking</b>Owned it
+                    end to end, from discovery to launch. Tracks token and credit spend across Claude, ChatGPT, Cursor
+                    and other AI platforms, not just seats.</div></div>
+                <div class="bk"><div class="num">10</div><div class="bt"><b>Enterprise accounts in discovery</b>Teams
+                    of 2,500 to 70,000 staff shaped what IT and finance needed to see first.</div></div>
+            </template>
+            <template id="z-match">
+                <div class="bk"><div class="num">65→92%</div><div class="bt"><b>Spend-to-app matching</b>Rebuilt as a
+                    retrieve-then-LLM pipeline on AWS Bedrock (Model Luna), with a golden dataset and an eval harness.
+                    Recall went from 54% to 86%.</div></div>
+                <div class="bk"><div class="num">$0.18</div><div class="bt"><b>Per 1,000 rows</b>Accurate enough to
+                    trust, cheap enough to run on every charge.</div></div>
+            </template>
+            <template id="z-mcp">
+                <div class="bk"><div class="num">8 orgs</div><div class="bt"><b>MCP server beta</b>Took it from idea to
+                    a beta live with 8 customer orgs. IT teams query their SaaS and AI data from the AI assistants they
+                    already use.</div></div>
+                <div class="bk"><div class="num">0→1</div><div class="bt"><b>Built with design partners</b>Picked the
+                    first use cases and the security model with customers, then ran a staged beta.</div></div>
+            </template>
         </section>
 
-        <!-- Experience Timeline Section -->
-        <section id="experience" class="section timeline-section">
-            <div class="container">
-                <h2 class="section-title" style="text-align: center; margin-bottom: 4rem;">Experience & Impact</h2>
-
-                <div class="timeline-container">
-                    <div class="timeline-line">
-                        <div class="timeline-progress" id="timeline-progress"></div>
-                    </div>
-
-                    <!-- Card 0: Zluri -->
-                    <article class="timeline-card-wrapper right" style="--card-accent: var(--color-accent-zluri);">
-                        <div class="timeline-node"></div>
-                        <div class="company-card">
-                            <div class="card-header">
-                                <img src="assets/zluri-logo.png" alt="Zluri Logo" class="company-logo">
-                                <div class="header-text">
-                                    <h3>Zluri</h3>
-                                    <h4>Senior Product Manager | 2026 - Present</h4>
-                                    <p class="card-scope">AI governance and security</p>
-                                </div>
-                            </div>
-
-                            <div class="impact-box">
-                                <div class="stat-item">
-                                    <span class="stat-value" data-target="92" data-suffix="%">0</span>
-                                    <span class="stat-label">LLM match precision</span>
-                                </div>
-                                <div class="stat-item">
-                                    <span class="stat-value" data-target="8">0</span>
-                                    <span class="stat-label">Orgs in MCP beta</span>
-                                </div>
-                                <div class="stat-item">
-                                    <span class="stat-value" data-target="30" data-suffix="%">0</span>
-                                    <span class="stat-label">Faster onboarding</span>
-                                </div>
-                            </div>
-
-                            <div class="accordion">
-                                <div class="accordion-item">
-                                    <button class="accordion-header">
-                                        Key Initiatives
-                                        <ion-icon name="chevron-down-outline" class="accordion-icon"></ion-icon>
-                                    </button>
-                                    <div class="accordion-content">
-                                        <div class="accordion-body">
-                                            <ul
-                                                style="list-style: disc; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.5rem;">
-                                                <li><strong>AI Consumption Tracking:</strong> Owned it end to end, an AI
-                                                    FinOps launch that tracks token and credit spend across Claude,
-                                                    ChatGPT, Cursor and AI agents.</li>
-                                                <li><strong>MCP Server:</strong> Launched Zluri's MCP server to 8
-                                                    customer orgs in beta, making Zluri the governance data layer for AI
-                                                    agents.</li>
-                                                <li><strong>LLM App Matching:</strong> Rebuilt spend-to-app matching as a
-                                                    retrieve-then-LLM pipeline on AWS Bedrock, with golden datasets and
-                                                    evals. Precision 65% to 92%, recall 54% to 86%.</li>
-                                                <li><strong>Account Classification:</strong> Shipped self-serve account
-                                                    classification, cutting B2B customer onboarding time by 30%.</li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="skills-tags">
-                                <span class="tag-pill">AI Agents</span>
-                                <span class="tag-pill">MCP</span>
-                                <span class="tag-pill">LLM Evals</span>
-                                <span class="tag-pill">AI FinOps</span>
-                                <span class="tag-pill">B2B SaaS</span>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Card 1: Allen -->
-                    <article class="timeline-card-wrapper left" style="--card-accent: var(--color-accent-allen);">
-                        <div class="timeline-node"></div>
-                        <div class="company-card">
-                            <div class="card-header">
-                                <img src="https://res.cloudinary.com/dwnrhiokb/image/upload/v1766125550/allen_logo_rpbtib.svg"
-                                    alt="Allen Logo" class="company-logo">
-                                <div class="header-text">
-                                    <h3>Allen</h3>
-                                    <h4>Senior Product Manager | 2023 - 2026</h4>
-                                </div>
-                            </div>
-
-                            <div class="impact-box">
-                                <div class="stat-item">
-                                    <span class="stat-value" data-target="75" data-suffix="%">0</span>
-                                    <span class="stat-label">Weekly attendance</span>
-                                </div>
-                                <div class="stat-item">
-                                    <span class="stat-value" data-target="80" data-suffix="%">0</span>
-                                    <span class="stat-label">Faster grading</span>
-                                </div>
-                                <div class="stat-item">
-                                    <span class="stat-value" data-target="36" data-suffix="%">0</span>
-                                    <span class="stat-label">More weekly learners</span>
-                                </div>
-                            </div>
-
-                            <div class="accordion">
-                                <div class="accordion-item">
-                                    <button class="accordion-header">
-                                        Key Initiatives
-                                        <ion-icon name="chevron-down-outline" class="accordion-icon"></ion-icon>
-                                    </button>
-                                    <div class="accordion-content">
-                                        <div class="accordion-body">
-                                            <ul
-                                                style="list-style: disc; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.5rem;">
-                                                <li><strong>0-to-1 Launch:</strong> Led the AI-powered live learning platform
-                                                    (streaming, AI evaluation, proctoring). Weekly attendance 55% to 75%,
-                                                    against a 45% industry average.</li>
-                                                <li><strong>Retention:</strong> Grew renewals 20% and weekly active
-                                                    learners 36% with a retention-led roadmap aligned with the CEO, CPO
-                                                    and VPs.</li>
-                                                <li><strong>Multimodal Eval:</strong> GenAI evaluator that grades
-                                                    handwritten answers for 50k+ students. Grading time down 80%, score
-                                                    variance down 37%.</li>
-                                                <li><strong>Churn Prediction:</strong> Built a churn model (87% accuracy)
-                                                    with data science, raising weekly retention 6%.</li>
-                                                <li><strong>Vision AI:</strong> Proctoring and in-class attentiveness
-                                                    tracking using Google MediaPipe. Attentiveness up 7%.</li>
-                                                <li><strong>In-house Streaming:</strong> Replaced a vendor, saving 50% on
-                                                    streaming costs at 1 lakh concurrent users.</li>
-                                                <li><strong>HTML Whiteboard:</strong> Built inhouse whiteboard
-                                                    to reduce data consumption by 80%. <strong>Patent Pending</strong>
-                                                </li>
-                                                <li><strong>B2B Platform:</strong> Scaled to 500+ partner schools and 10k
-                                                    concurrent users, with 98% of classes error-free.</li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="skills-tags">
-                                <span class="tag-pill">0-1 Launch</span>
-                                <span class="tag-pill">AI/ML</span>
-                                <span class="tag-pill">LLMs</span>
-                                <span class="tag-pill">Computer Vision</span>
-                                <span class="tag-pill">EdTech</span>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Card 2: Microsoft -->
-                    <article class="timeline-card-wrapper right" style="--card-accent: var(--color-accent-microsoft);">
-                        <div class="timeline-node"></div>
-                        <div class="company-card">
-                            <div class="card-header">
-                                <img src="https://res.cloudinary.com/dwnrhiokb/image/upload/v1766125550/microsoft_logo_d9dkyt.png"
-                                    alt="Microsoft Logo" class="company-logo">
-                                <div class="header-text">
-                                    <h3>Microsoft</h3>
-                                    <h4>Product Manager 2 | 2021 - 2023</h4>
-                                </div>
-                            </div>
-
-                            <div class="impact-box">
-                                <div class="stat-item">
-                                    <span class="stat-value" data-target="250" data-suffix="M+">0</span>
-                                    <span class="stat-label">Users reached</span>
-                                </div>
-                                <div class="stat-item">
-                                    <span class="stat-value" data-target="5" data-suffix="x">0</span>
-                                    <span class="stat-label">Faster suggestions</span>
-                                </div>
-                                <div class="stat-item">
-                                    <span class="stat-value" data-target="6">0</span>
-                                    <span class="stat-label">Enterprise contracts</span>
-                                </div>
-                            </div>
-
-                            <div class="accordion">
-                                <div class="accordion-item">
-                                    <button class="accordion-header">
-                                        Key Initiatives
-                                        <ion-icon name="chevron-down-outline" class="accordion-icon"></ion-icon>
-                                    </button>
-                                    <div class="accordion-content">
-                                        <div class="accordion-body">
-                                            <ul
-                                                style="list-style: disc; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.5rem;">
-                                                <li><strong>Search Suggestions:</strong> Owned suggestions for Windows,
-                                                    Outlook, Teams and Edge. Personalized history suggestions raised
-                                                    search success 1.8% for 250M MAU.</li>
-                                                <li><strong>Edge Inference:</strong> Deployed ONNX models on device,
-                                                    cutting Windows search latency 5x (300ms to 60ms) across 5
-                                                    engineering teams.</li>
-                                                <li><strong>Suggestions API:</strong> Turned a 42-customer enterprise
-                                                    preview into 6 contracts, owning schema, versioning and developer
-                                                    docs.</li>
-                                                <li><strong>Experimentation:</strong> Lifted suggestion CTR 5% with A/B
-                                                    tests on 10M users.</li>
-                                                <li><strong>One Searchbox:</strong> Wrote and sold the strategy across
-                                                    Bing, Windows, Office, SharePoint and Edge.</li>
-                                                <li><strong>B2B Evangelization:</strong> Grew Embedded Search Box MAU 10%
-                                                    through outreach to 50K+ Microsoft 365 developers and admins.</li>
-
-                                            </ul>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="skills-tags">
-                                <span class="tag-pill">Machine Learning</span>
-                                <span class="tag-pill">Search and Recommendation</span>
-                                <span class="tag-pill">APIs</span>
-                                <span class="tag-pill">B2B SaaS</span>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Card 3: IIM Calcutta -->
-                    <article class="timeline-card-wrapper left" style="--card-accent: var(--color-accent-iim);">
-                        <div class="timeline-node"></div>
-                        <div class="company-card">
-                            <div class="card-header">
-                                <img src="https://res.cloudinary.com/dwnrhiokb/image/upload/v1766125552/iimc_logo_jdglm1.png"
-                                    alt="IIM Logo" class="company-logo">
-                                <div class="header-text">
-                                    <h3>IIM Calcutta</h3>
-                                    <h4>MBA | 2019 - 2021</h4>
-                                </div>
-                            </div>
-
-                            <div style="padding: 1rem 0; color: var(--color-text-muted); font-size: 0.95rem;">
-                                <p>Transitioned from Engineering to Product Management.</p>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Card 4: Barclays -->
-                    <article class="timeline-card-wrapper right" style="--card-accent: var(--color-accent-barclays);">
-                        <div class="timeline-node"></div>
-                        <div class="company-card">
-                            <div class="card-header">
-                                <img src="https://res.cloudinary.com/dwnrhiokb/image/upload/v1766125551/barclays_logo_ryjqga.png"
-                                    alt="Barclays Logo" class="company-logo">
-                                <div class="header-text">
-                                    <h3>Barclays</h3>
-                                    <h4>Software Developer | 2017 - 2019</h4>
-                                </div>
-                            </div>
-
-                            <div class="impact-box">
-                                <div class="stat-item">
-                                    <span class="stat-value" data-target="25" data-suffix="%">0</span>
-                                    <span class="stat-label">Lower cloud costs</span>
-                                </div>
-                                <div class="stat-item">
-                                    <span class="stat-value" data-target="190" data-suffix="h">0</span>
-                                    <span class="stat-label">Hours saved a week</span>
-                                </div>
-                            </div>
-
-                            <div class="accordion">
-                                <div class="accordion-item">
-                                    <button class="accordion-header">
-                                        Projects
-                                        <ion-icon name="chevron-down-outline" class="accordion-icon"></ion-icon>
-                                    </button>
-                                    <div class="accordion-content">
-                                        <div class="accordion-body">
-                                            <ul
-                                                style="list-style: disc; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.5rem;">
-                                                <li><strong>Cloud Migration:</strong> Led the AWS cloud roadmap for 14
-                                                    banking modules, cutting costs 25% and server procurement time
-                                                    95%.</li>
-                                                <li><strong>CI/CD:</strong> Introduced Jenkins and Chef automation,
-                                                    saving 190 engineering hours a week.</li>
-                                                <li><strong>Contract Lifecycle Tool:</strong> Built CLM to manage
-                                                    contracts worth $3 Bn+ revenue
-                                                </li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="skills-tags">
-                                <span class="tag-pill">AWS</span>
-                                <span class="tag-pill">Cloud</span>
-
-                                <span class="tag-pill">Java</span>
-                                <span class="tag-pill">DevOps</span>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Card 5: College of Engineering Pune -->
-                    <article class="timeline-card-wrapper left" style="--card-accent: var(--color-accent-iim);">
-                        <div class="timeline-node"></div>
-                        <div class="company-card">
-                            <div class="card-header">
-                                <img src="https://res.cloudinary.com/dwnrhiokb/image/upload/v1766125551/coep_logo_cnnxty.jpg"
-                                    alt="COEP Logo" class="company-logo">
-                                <div class="header-text">
-                                    <h3>College of Engineering Pune</h3>
-                                    <h4>Bachelor of Technology - Information Technology | 2013 - 2017</h4>
-                                </div>
-                            </div>
-                        </div>
-                    </article>
-
-                </div>
-            </div>
+        <!-- ALLEN (draft) -->
+        <section class="sec">
+            <div class="lb">Going hands-on · Allen, 2023–2026</div>
+            <p class="p">Before Zluri, I wanted to build something from scratch. Allen was starting a new online
+                learning business from nothing, and I joined as one of its very first product people. I <span class="k" role="button" tabindex="0"
+                    data-card="a-live">built the live class platform from zero</span>, and weekly
+                attendance grew from 55% to 75%, well above the 45% industry average. Then we <span class="k" role="button" tabindex="0" data-card="a-ai">taught it to look after each student</span>: noticing who drifts in class,
+                grading their homework, and spotting who might leave.</p>
+            <template id="a-live">
+                <div class="bk"><div class="num">55→75%</div><div class="bt"><b>Weekly attendance</b>Grew over two years
+                    on a platform built from zero, against a 45% industry average.</div></div>
+                <div class="bk"><div class="num">500+</div><div class="bt"><b>Partner schools</b>Running online classes
+                    and tests on the same platform.</div></div>
+                <div class="bk"><div class="num">−50%</div><div class="bt"><b>In-house streaming</b>Replaced a
+                    third-party video vendor at half the cost, scaling to 1 lakh concurrent users.</div></div>
+            </template>
+            <template id="a-ai">
+                <div class="bk"><div class="num">+7%</div><div class="bt"><b>In class: attention</b>Vision AI on Google
+                    MediaPipe spotted inactivity and cheating, and raised attentiveness.</div></div>
+                <div class="bk"><div class="num">80%</div><div class="bt"><b>After class: homework</b>A multimodal grader
+                    reads handwritten answers and diagrams. Grading 80% faster, score variance down 37%.</div></div>
+                <div class="bk"><div class="num">87%</div><div class="bt"><b>Before they leave: churn</b>A prediction
+                    model flagged students at risk for outreach. Weekly retention up 6%.</div></div>
+            </template>
         </section>
 
-        <!-- Case Studies -->
-        <section id="case-studies" class="section">
-            <div class="container">
-                <h2 class="section-title" style="text-align: center;">Featured Case Studies</h2>
-                <div class="case-study-grid">
-                    <div class="case-card">
-                        <div class="case-image"></div>
-                        <div class="case-content">
-                            <h3>LLM App Matching at Zluri</h3>
-                            <p style="color: var(--color-text-muted); font-size: 0.9rem; margin-bottom: 1rem;">A
-                                retrieve-then-LLM matcher with golden datasets and evals. Precision 65% to 92%.</p>
-                        </div>
-                    </div>
-                    <div class="case-card">
-                        <div class="case-image"></div>
-                        <div class="case-content">
-                            <h3>Edge Inference at Scale</h3>
-                            <p style="color: var(--color-text-muted); font-size: 0.9rem; margin-bottom: 1rem;">Cutting
-                                Windows search suggestion latency 5x with ONNX models on device, for 250M+ users.</p>
-                        </div>
-                    </div>
-                    <div class="case-card">
-                        <div class="case-image"></div>
-                        <div class="case-content">
-                            <h3>Multimodal Homework Eval</h3>
-                            <p style="color: var(--color-text-muted); font-size: 0.9rem; margin-bottom: 1rem;">
-                                GenAI grading of handwritten answers for 50k+ students. 80% faster, 37% less score
-                                variance.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <!-- MICROSOFT (draft) -->
+        <section class="sec">
+            <div class="lb">Scale · Microsoft, 2021–2023</div>
+            <p class="p">At Microsoft I owned the search suggestions in Windows, Outlook, Teams and Edge, and helped
+                raise search success by 1.8% for 250 million people. I <span class="k" role="button" tabindex="0" data-card="m-b2b">opened the
+                    suggestions up to developers and businesses</span>, and I <span class="k" role="button" tabindex="0" data-card="m-device">moved them onto the device</span> so they showed up five times faster.</p>
+            <template id="m-b2b">
+                <div class="bk"><div class="num">6</div><div class="bt"><b>Suggestions API</b>Owned the API for outside
+                    developers end to end. A 42-customer enterprise preview turned into 6 contracts.</div></div>
+                <div class="bk"><div class="num">+2.5M</div><div class="bt"><b>Edge address bar</b>Brought enterprise
+                    suggestions into Edge, growing monthly users 25%.</div></div>
+                <div class="bk"><div class="num">50k+</div><div class="bt"><b>Embedded Search Box</b>Took it to Microsoft
+                    365 developers and admins, growing its monthly users 10%.</div></div>
+            </template>
+            <template id="m-device">
+                <div class="bk"><div class="num">5x</div><div class="bt"><b>On-device ML</b>Moved the suggestions
+                    backend to edge inference, with offline support. Aligned 5 teams on the rebuild.</div></div>
+            </template>
         </section>
 
-        <!-- Personal Projects -->
-        <section id="projects" class="section section-alt">
-            <div class="container">
-                <h2 class="section-title" style="text-align: center;">AI Builder Projects</h2>
-                <div class="case-study-grid">
-                    <!-- SpecBuilder Project -->
-                    <div class="case-card">
-                        <img src="specengine_hero.png" alt="SpecBuilder AI" class="case-image"
-                            style="object-fit: cover; width: 100%; height: 200px;">
-                        <div class="case-content">
-                            <h3>SpecBuilder</h3>
-                            <div class="skills-tags" style="margin-bottom: 0.5rem;">
-                                <span class="tag-pill" style="font-size: 0.7rem;">Agentic AI</span>
-                                <span class="tag-pill" style="font-size: 0.7rem;">LangGraph</span>
-                            </div>
-                            <p style="color: var(--color-text-muted); font-size: 0.9rem; margin-bottom: 1rem;">
-                                Multi-agent LangGraph and Gemini tool that turns rough drafts into PRDs, with a Socratic
-                                inquiry engine that surfaces unknown unknowns.</p>
-                            <a href="specengine.html"
-                                style="color: var(--color-secondary); font-weight: 600; font-size: 0.9rem;">View Project
-                                &rarr;</a>
-                        </div>
-                    </div>
-
-                    <div class="case-card">
-                        <div class="case-image case-image-art case-image-ttt">
-                            <span>TTT</span>
-                        </div>
-                        <div class="case-content">
-                            <h3>TTT (To The T)</h3>
-                            <div class="skills-tags" style="margin-bottom: 0.5rem;">
-                                <span class="tag-pill" style="font-size: 0.7rem;">Multi-agent</span>
-                                <span class="tag-pill" style="font-size: 0.7rem;">Developer Tools</span>
-                            </div>
-                            <p style="color: var(--color-text-muted); font-size: 0.9rem; margin-bottom: 1rem;">
-                                A 7-agent tool that validates product ideas through competitor teardowns and gap
-                                analysis, then hands off spec files to coding agents. Published on npm.</p>
-                            <a href="https://github.com/shubham2901/TTT" target="_blank" rel="noopener"
-                                style="color: var(--color-secondary); font-weight: 600; font-size: 0.9rem;">View on
-                                GitHub &rarr;</a>
-                        </div>
-                    </div>
-                    <div class="case-card">
-                        <div class="case-image case-image-art case-image-penfight">
-                            <span>PenFight</span>
-                        </div>
-                        <div class="case-content">
-                            <h3>PenFight</h3>
-                            <div class="skills-tags" style="margin-bottom: 0.5rem;">
-                                <span class="tag-pill" style="font-size: 0.7rem;">Agentic Coding</span>
-                                <span class="tag-pill" style="font-size: 0.7rem;">Mobile Game</span>
-                            </div>
-                            <p style="color: var(--color-text-muted); font-size: 0.9rem; margin-bottom: 1rem;">
-                                A physics mobile game I shipped solo with agentic AI coding. 40k+ installs and 10k MAU
-                                on Google Play.</p>
-                            <a href="https://play.google.com/store/apps/details?id=com.penfight.game" target="_blank"
-                                rel="noopener"
-                                style="color: var(--color-secondary); font-weight: 600; font-size: 0.9rem;">Get it on
-                                Google Play &rarr;</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <!-- BARCLAYS (draft, no cards) -->
+        <section class="sec">
+            <div class="lb">The coding years · Barclays, 2017–2019</div>
+            <p class="p">I started as a software developer at Barclays, writing Java and Python for investment bankers.
+                I built a deal platform that 150 bankers used to log over 1,000 M&amp;A deals a month, and planned the
+                bank’s move to AWS across 14 modules, cutting costs by 25%. Then I went to IIM Calcutta for an MBA, to
+                learn more about the business side of what I was building.</p>
         </section>
 
-        <!-- Skills -->
-        <section id="skills" class="section">
-            <div class="container">
-                <h2 class="section-title" style="text-align: center;">Competencies</h2>
-                <div class="skills-grid">
-                    <div class="skill-category">
-                        <h3>Product Management</h3>
-                        <div class="skills-tags">
-                            <span class="tag-pill">0-to-1 Launch</span>
-                            <span class="tag-pill">Product Strategy</span>
-                            <span class="tag-pill">Customer Discovery</span>
-                            <span class="tag-pill">Go-to-Market</span>
-                            <span class="tag-pill">Experimentation and A/B Testing</span>
-                            <span class="tag-pill">Metrics and Analytics</span>
-                            <span class="tag-pill">API Lifecycle</span>
-                            <span class="tag-pill">Stakeholder Alignment</span>
-                        </div>
-                    </div>
-                    <div class="skill-category">
-                        <h3>AI & Technical</h3>
-                        <div class="skills-tags">
-                            <span class="tag-pill">LLMs & GenAI</span>
-                            <span class="tag-pill">RAG & Evals</span>
-                            <span class="tag-pill">AI Agents & MCP</span>
-                            <span class="tag-pill">Multimodal AI</span>
-                            <span class="tag-pill">Computer Vision</span>
-                            <span class="tag-pill">Edge Inference</span>
-                            <span class="tag-pill">SQL & Python</span>
-                            <span class="tag-pill">AWS</span>
-                            <span class="tag-pill">Claude Code & Cursor</span>
-                            <span class="tag-pill">LangGraph</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <!-- ON MY OWN (draft) -->
+        <section class="sec own">
+            <div class="lb">On my own</div>
+            <p class="p">I still build on my own, one project at a time, to learn the craft. <span class="k" role="button" tabindex="0" data-card="p-pen">PenFight</span> is a physics game with more than 40,000 installs. <span class="k" role="button" tabindex="0"
+                    data-card="p-ttt">TTT</span> and <span class="k" role="button" tabindex="0" data-card="p-spec">SpecBuilder</span> are tools for people building with AI.</p>
+            <template id="p-pen">
+                <div class="bk"><div class="num">40k+</div><div class="bt"><b>PenFight</b>A physics mobile game built solo
+                    with AI coding (Matter.js, Capacitor). 10k monthly players.<a class="lk"
+                        href="https://play.google.com/store/apps/details?id=com.penfight.game" target="_blank"
+                        rel="noopener">Get it on Google Play →</a></div></div>
+            </template>
+            <template id="p-ttt">
+                <div class="bk"><div class="num">7</div><div class="bt"><b>TTT (To The T)</b>A 7-agent tool that checks
+                    an idea against competitors and gaps before you build, then hands spec files to coding agents.
+                    Published on npm.<a class="lk" href="https://github.com/shubham2901/TTT" target="_blank"
+                        rel="noopener">View on GitHub →</a></div></div>
+            </template>
+            <template id="p-spec">
+                <div class="bk"><div class="num">PRD</div><div class="bt"><b>SpecBuilder</b>LangGraph and Gemini turn
+                    rough notes into a PRD, with a Socratic engine that surfaces the unknowns.<a class="lk"
+                        href="specengine.html">Read more →</a></div></div>
+            </template>
         </section>
 
-        <!-- Contact & Footer -->
-        <section id="contact" class="section" style="text-align: center; padding-bottom: 4rem;">
-            <div class="container">
-                <h2 class="section-title">Let's Connect</h2>
-                <p
-                    style="color: var(--color-text-muted); margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto;">
-                    Open to Senior and Lead Product Manager roles in AI products, AI agents and B2B SaaS.
-                </p>
-                <div class="hero-buttons">
-                    <a href="https://www.linkedin.com/in/shubham-gatkal" target="_blank" class="btn btn-primary"
-                        style="padding: 1em 2.5em;">
-                        <ion-icon name="logo-linkedin"></ion-icon> LinkedIn
-                    </a>
-                    <a href="mailto:shubhamgatkal2901@gmail.com" class="btn btn-secondary"
-                        style="border: 2px solid var(--color-primary); color: var(--color-text); padding: 1em 2.5em;">
-                        <ion-icon name="mail-outline"></ion-icon> Email Me
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <footer
-            style="text-align: center; padding: 2rem; border-top: 1px solid var(--color-border); color: var(--color-text-muted); font-size: 0.85rem;">
-            <p>Built this portfolio website using Google Antigravity</p>
+        <footer class="foot">
+            <p>Open to Senior and Lead PM roles in AI products and startups.</p>
+            <nav class="links" aria-label="Contact">
+                <a href="https://www.linkedin.com/in/shubham-gatkal" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="mailto:shubhamgatkal2901@gmail.com">Email</a>
+            </nav>
         </footer>
+
+        <div class="ln" aria-hidden="true"></div>
+        <div class="gp" id="card" role="region" aria-live="polite" aria-label="Details"><div class="gi"></div></div>
     </main>
 
     <script src="script.js"></script>
-    <!-- Vercel Analytics -->
     <script defer src="/_vercel/insights/script.js"></script>
 </body>
 

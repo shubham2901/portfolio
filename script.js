@@ -1,200 +1,148 @@
-document.addEventListener('DOMContentLoaded', () => {
+// Side vision fading: click an underlined phrase, other words blur and fade by
+// distance, the phrase's underline stretches into the top edge of a card that
+// unrolls below its paragraph. Click the phrase again, empty space, or Esc to close.
+(function () {
+    const page = document.getElementById('page');
+    const card = document.getElementById('card');
+    const inner = card.querySelector('.gi');
+    const line = page.querySelector('.ln');
+    if (!page || !card) return;
 
-    // --- Sticky Header Logic ---
-    const header = document.querySelector('.header');
-    window.addEventListener('scroll', () => {
-        if (window.scrollY > 50) {
-            header.classList.add('scrolled');
-        } else {
-            header.classList.remove('scrolled');
-        }
-    });
-
-    // --- Timeline Drawing Animation ---
-    const timelineContainer = document.querySelector('.timeline-container');
-    const timelineProgress = document.getElementById('timeline-progress');
-
-    // Function to update the timeline line height based on scroll
-    function updateTimelineProgress() {
-        const rect = timelineContainer.getBoundingClientRect();
-        const windowHeight = window.innerHeight;
-
-        // Calculate how much of the timeline container has been scrolled past the center of the viewport
-        // We want the line to draw as we scroll down
-        const startOffset = windowHeight * 0.5;
-        const containerTop = rect.top;
-        const containerHeight = rect.height;
-
-        let progress = 0;
-
-        if (containerTop < startOffset) {
-            // Container has entered the "active" zone
-            const distance = startOffset - containerTop;
-            progress = (distance / containerHeight) * 100;
-        }
-
-        // Clamp between 0 and 100
-        progress = Math.max(0, Math.min(100, progress));
-        timelineProgress.style.height = `${progress}%`;
-    }
-
-    if (timelineContainer && timelineProgress) {
-        window.addEventListener('scroll', updateTimelineProgress);
-        // Initial check
-        updateTimelineProgress();
-    }
-
-
-    // --- Particle System ---
-    const canvas = document.getElementById('hero-particles');
-    if (canvas) {
-        const ctx = canvas.getContext('2d');
-        const particleRGB = (getComputedStyle(document.documentElement).getPropertyValue('--particle-rgb') || '129, 140, 248').trim();
-        let particles = [];
-
-        function resizeCanvas() {
-            canvas.width = window.innerWidth;
-            canvas.height = document.querySelector('.hero').offsetHeight;
-        }
-
-        window.addEventListener('resize', resizeCanvas);
-        resizeCanvas();
-
-        class Particle {
-            constructor() {
-                this.x = Math.random() * canvas.width;
-                this.y = Math.random() * canvas.height;
-                this.size = Math.random() * 2 + 0.5;
-                this.speedX = Math.random() * 0.5 - 0.25;
-                this.speedY = Math.random() * 0.5 - 0.25;
-                this.opacity = Math.random() * 0.5 + 0.1;
-            }
-
-            update() {
-                this.x += this.speedX;
-                this.y += this.speedY;
-
-                if (this.x > canvas.width) this.x = 0;
-                if (this.x < 0) this.x = canvas.width;
-                if (this.y > canvas.height) this.y = 0;
-                if (this.y < 0) this.y = canvas.height;
-            }
-
-            draw() {
-                ctx.fillStyle = `rgba(${particleRGB}, ${this.opacity})`; // Theme accent
-                ctx.beginPath();
-                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-                ctx.fill();
-            }
-        }
-
-        function initParticles() {
-            particles = [];
-            const particleCount = Math.min(100, (canvas.width * canvas.height) / 10000); // Responsive count
-            for (let i = 0; i < particleCount; i++) {
-                particles.push(new Particle());
-            }
-        }
-
-        function animateParticles() {
-            ctx.clearRect(0, 0, canvas.width, canvas.height);
-            particles.forEach(particle => {
-                particle.update();
-                particle.draw();
+    // Split paragraph text into word spans so each word can fade on its own.
+    page.querySelectorAll('.p').forEach(p => {
+        [...p.childNodes].forEach(n => {
+            if (n.nodeType !== 3) return;
+            const frag = document.createDocumentFragment();
+            n.textContent.split(/(\s+)/).forEach(t => {
+                if (!t) return;
+                if (/^\s+$/.test(t)) { frag.appendChild(document.createTextNode(' ')); return; }
+                const s = document.createElement('span');
+                s.className = 'wd';
+                s.textContent = t;
+                frag.appendChild(s);
             });
-            requestAnimationFrame(animateParticles);
+            p.replaceChild(frag, n);
+        });
+    });
+
+    const faders = [...page.querySelectorAll('.wd, .k, .name, .role, .lb, .links, .foot')];
+    faders.forEach(e => e.classList.add('fx'));
+    page.querySelectorAll('.k').forEach(k => k.setAttribute('aria-expanded', 'false'));
+
+    let current = null;
+    let busy = false;
+
+    const centre = e => { const b = e.getBoundingClientRect(); return [b.left + b.width / 2, b.top + b.height / 2]; };
+
+    function fadeAround(k) {
+        const [kx, ky] = centre(k);
+        faders.forEach(e => {
+            if (e === k) { e.style.opacity = ''; e.style.filter = ''; e.style.transitionDelay = ''; return; }
+            const [ex, ey] = centre(e);
+            const dx = ex - kx, dy = (ey - ky) * 1.6;
+            const f = Math.min(Math.sqrt(dx * dx + dy * dy) / 420, 1);
+            e.style.transitionDelay = (f * .12).toFixed(3) + 's';
+            e.style.opacity = (1 - .72 * (.3 + .7 * f)).toFixed(2);
+            e.style.filter = 'grayscale(1) blur(' + (.3 + 2 * f).toFixed(2) + 'px)';
+        });
+    }
+
+    function clearFade() {
+        faders.forEach(e => {
+            e.style.transitionDelay = (Math.random() * .1).toFixed(2) + 's';
+            e.style.opacity = '';
+            e.style.filter = '';
+        });
+    }
+
+    function open(k) {
+        const tpl = document.getElementById(k.dataset.card);
+        if (!tpl) return;
+        busy = true;
+        current = k;
+        page.querySelectorAll('.k').forEach(x => x.setAttribute('aria-expanded', String(x === k)));
+        fadeAround(k);
+
+        const sec = k.closest('.sec');
+        const label = sec.querySelector('.lb');
+        inner.innerHTML = '';
+        if (label) {
+            const co = document.createElement('div');
+            co.className = 'co';
+            co.textContent = label.textContent;
+            inner.appendChild(co);
         }
+        const hd = document.createElement('div');
+        hd.className = 'hd';
+        hd.textContent = k.textContent;
+        inner.appendChild(hd);
+        inner.appendChild(tpl.content.cloneNode(true));
+        const cl = document.createElement('div');
+        cl.className = 'cl';
+        cl.textContent = 'Click anywhere to close';
+        inner.appendChild(cl);
 
-        initParticles();
-        animateParticles();
+        const pr = page.getBoundingClientRect();
+        const rects = k.getClientRects();
+        const kr = rects[rects.length - 1] || k.getBoundingClientRect();
+        const para = k.closest('.p').getBoundingClientRect();
+        const top = kr.bottom - pr.top + 14;
+
+        card.style.left = (para.left - pr.left) + 'px';
+        card.style.width = para.width + 'px';
+        card.style.top = top + 'px';
+
+        // Make sure the page is tall enough for the card.
+        const need = top + card.offsetHeight + 48 - page.offsetHeight;
+        page.style.paddingBottom = need > 0 ? (96 + need) + 'px' : '';
+
+        line.style.transition = 'none';
+        line.style.left = (kr.left - pr.left) + 'px';
+        line.style.top = (kr.bottom - pr.top - 1.5) + 'px';
+        line.style.width = kr.width + 'px';
+        line.style.opacity = 1;
+        void line.offsetWidth;
+        line.style.transition = '';
+        line.style.left = (para.left - pr.left) + 'px';
+        line.style.top = top + 'px';
+        line.style.width = para.width + 'px';
+
+        requestAnimationFrame(() => page.classList.add('open'));
+        setTimeout(() => { busy = false; }, 450);
     }
 
+    function close(next) {
+        page.classList.remove('open');
+        line.style.opacity = 0;
+        if (next) { setTimeout(next, 220); return; }
+        clearFade();
+        page.querySelectorAll('.k').forEach(x => x.setAttribute('aria-expanded', 'false'));
+        page.style.paddingBottom = '';
+        if (current) current.focus({ preventScroll: true });
+        current = null;
+    }
 
-    // --- Intersection Observer for Animations (Cards & Counters) ---
-    const observerOptions = {
-        threshold: 0.1,
-        rootMargin: '0px 0px -50px 0px'
-    };
-
-    const animateOnScroll = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                // Reveal Timeline Cards
-                if (entry.target.classList.contains('timeline-card-wrapper')) {
-
-                    // Add slight stagger if scrolling fast
-                    entry.target.style.transitionDelay = '0.1s';
-
-                    entry.target.classList.add('visible');
-                    animateOnScroll.unobserve(entry.target);
-
-                    // Trigger counters inside this card
-                    const counters = entry.target.querySelectorAll('.stat-value');
-                    counters.forEach(counter => {
-                        animateCounter(counter);
-                    });
-                }
-            }
-        });
-    }, observerOptions);
-
-    // Observe timeline cards
-    document.querySelectorAll('.timeline-card-wrapper').forEach(card => {
-        animateOnScroll.observe(card);
+    document.addEventListener('click', e => {
+        if (busy) return;
+        if (e.target.closest('a')) return; // let links in cards work
+        const k = e.target.closest('.k');
+        if (current) {
+            if (k && k !== current) close(() => open(k));
+            else close();
+            return;
+        }
+        if (k) open(k);
     });
 
-    // --- Counter Animation Logic ---
-    function animateCounter(el) {
-        const target = parseFloat(el.getAttribute('data-target'));
-        const suffix = el.getAttribute('data-suffix') || '';
-        const prefix = el.getAttribute('data-prefix') || '';
-        const duration = 2000; // Slower counter for smoother feel
-        const frameDuration = 1000 / 60; // 60fps
-        const totalFrames = Math.round(duration / frameDuration);
-
-        let frame = 0;
-
-        const timer = setInterval(() => {
-            frame++;
-            const progress = frame / totalFrames;
-            const easeProgress = easeOutQuad(progress);
-
-            const currentValue = easeProgress * target;
-
-            // Format: if integer, show integer. If float, show 1 decimal
-            el.textContent = prefix + (Number.isInteger(target) ? Math.round(currentValue) : currentValue.toFixed(1)) + suffix;
-
-            if (frame === totalFrames) {
-                clearInterval(timer);
-                el.textContent = prefix + target + suffix; // Ensure final value is exact
-            }
-        }, frameDuration);
-    }
-
-    function easeOutQuad(x) {
-        return 1 - (1 - x) * (1 - x);
-    }
-
-
-    // --- Accordion Logic ---
-    const accHeaders = document.querySelectorAll('.accordion-header');
-
-    accHeaders.forEach(header => {
-        header.addEventListener('click', () => {
-            const content = header.nextElementSibling;
-            const isActive = header.classList.contains('active');
-
-            // Toggle active class
-            header.classList.toggle('active');
-
-            if (isActive) {
-                // Close
-                content.style.maxHeight = null;
-            } else {
-                // Open: Set max-height to scrollHeight
-                content.style.maxHeight = content.scrollHeight + "px";
-            }
-        });
+    document.addEventListener('keydown', e => {
+        if (e.key === 'Escape' && current) { close(); return; }
+        const k = e.target.closest && e.target.closest('.k');
+        if (k && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); k.click(); }
     });
 
-});
+    let rw = window.innerWidth;
+    window.addEventListener('resize', () => {
+        if (window.innerWidth !== rw && current) close();
+        rw = window.innerWidth;
+    });
+})();
