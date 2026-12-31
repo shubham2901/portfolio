@@ -25,7 +25,7 @@
         });
     });
 
-    const faders = [...page.querySelectorAll('.wd, .k, .name, .role, .lb, .links, .foot')];
+    const faders = [...page.querySelectorAll('.wd, .k, .pol, .name, .role, .lb, .links, .foot')];
     faders.forEach(e => e.classList.add('fx'));
     page.querySelectorAll('.k').forEach(k => k.setAttribute('aria-expanded', 'false'));
 

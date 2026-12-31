@@ -61,6 +61,12 @@ body::before {
 .links a { color: var(--ink-soft); text-decoration: none; border-bottom: 1px solid var(--rule); padding-bottom: 1px; }
 .links a:hover, .links a:focus-visible { color: var(--rust); border-color: var(--rust); }
 
+/* Headshot: tilted polaroid held by a strip of rust washi tape */
+.hd { display: flex; align-items: center; gap: 24px; }
+.pol { flex: none; position: relative; background: #fbf7ec; padding: 7px 7px 22px; transform: rotate(-3deg); box-shadow: 0 10px 24px -14px rgba(70, 45, 20, .45); }
+.pol img { display: block; width: 96px; height: 96px; object-fit: cover; }
+.tape { position: absolute; top: -9px; left: 50%; width: 54px; height: 18px; margin-left: -27px; background: rgba(180, 85, 58, .32); transform: rotate(4deg); box-shadow: 0 1px 1px rgba(0, 0, 0, .05); }
+
 /* Story */
 .sec { margin: 0 0 40px; }
 .p { font-size: 20px; line-height: 1.75; margin: 0; }
@@ -147,6 +153,9 @@ h2.lb { margin: 0 0 4px; }
 @media (max-width: 560px) {
     .page { padding: 56px 16px 72px; }
     .name { font-size: 36px; }
+    .hd { gap: 18px; }
+    .pol { padding: 6px 6px 18px; }
+    .pol img { width: 80px; height: 80px; }
     .p { font-size: 18.5px; }
     .intro .p { font-size: 19.5px; }
     .gp { padding: 16px 16px 18px; }
