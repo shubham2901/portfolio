@@ -1,0 +1,5 @@
+# Everyone, including search and AI crawlers, may read the whole site.
+User-agent: *
+Allow: /
+
+Sitemap: https://shubhamgatkal.com/sitemap.xml

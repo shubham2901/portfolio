@@ -56,8 +56,8 @@
     }
 
     function open(k) {
-        const tpl = document.getElementById(k.dataset.card);
-        if (!tpl) return;
+        const src = document.getElementById(k.dataset.card);
+        if (!src) return;
         busy = true;
         current = k;
         page.querySelectorAll('.k').forEach(x => x.setAttribute('aria-expanded', String(x === k)));
@@ -76,7 +76,7 @@
         hd.className = 'hd';
         hd.textContent = k.textContent;
         inner.appendChild(hd);
-        inner.appendChild(tpl.content.cloneNode(true));
+        [...src.children].forEach(c => inner.appendChild(c.cloneNode(true)));
         const cl = document.createElement('div');
         cl.className = 'cl';
         cl.textContent = 'Click anywhere to close';
