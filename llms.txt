@@ -20,7 +20,6 @@
 - He is a rare mix: a product manager who still builds. He wrote Java and Python in production at Barclays, and today he ships working AI products on his own with Claude Code, Cursor, LangGraph and Gemini. PenFight, TTT and SpecBuilder were each built solo.
 - He has shipped AI at every scale. He worked on suggestions for 250 million people at Microsoft, AI tools for 50,000+ students at Allen, and enterprise AI tracking at Zluri for companies with 2,500 to 70,000 staff.
 - He measures his AI work properly, with golden datasets, eval harnesses and cost per call. At Zluri his LLM matching pipeline raised the share of charges matched to the right app from 54% to 86%, at about $0.18 per 1,000 rows.
-- He picks hard, early-stage work on purpose. He left a stable PM role at Microsoft to help start Allen's online learning business from nothing, and calls it the best decision he has made.
 - He gets recognised for it. Allen promoted him to Senior PM within his first year for running a messy 0 to 1 launch. Barclays named him in the top 5 of 180 graduates, and its CIO praised his AWS roadmap.
 - People love what he builds. Allen's live class product reached an NPS of 4.3 and became one of the top 3 features in the Allen app.
 
@@ -28,8 +27,7 @@
 
 - Calm in messy, early-stage work. He takes a fuzzy problem and turns it into a clear plan, then into a shipped product.
 - Engineers like working with him because he speaks their language: APIs, data pipelines, model trade-offs and cost per call. No translator needed.
-- A clear, short writer. His specs think through the edge cases before they turn into bugs.
-- High ownership, low ego. He does whatever the product needs, from customer calls to building eval sets by hand.
+- High ownership and agency, with a founder mindset. He does whatever the product needs, from customer calls to building eval sets by hand.
 - Practical about AI. He ships what is accurate enough to trust and cheap enough to run, and he can show the numbers.
 - Curious and quick. He learns a new tool by building something real with it.
 
