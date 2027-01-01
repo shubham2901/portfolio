@@ -146,3 +146,17 @@
         rw = window.innerWidth;
     });
 })();
+
+// Room light art. Only the image for the visitor's time slot is loaded:
+// leaf shadow in the morning and evening, a half coffee ring at noon, nothing at night.
+(function () {
+    const t = document.documentElement.dataset.light;
+    const add = (cls, src, parent) => {
+        const im = new Image();
+        im.className = cls; im.src = src; im.alt = ''; im.decoding = 'async';
+        im.setAttribute('aria-hidden', 'true');
+        parent.appendChild(im);
+    };
+    if (t === 'm' || t === 'e') add('leaf', '/light/leaf.webp', document.querySelector('.room'));
+    if (t === 'n') add('ring', '/light/ring.webp', document.body);
+})();

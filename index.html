@@ -11,7 +11,7 @@
         content="Shubham Gatkal, Senior Product Manager and ex-engineer. AI products at Microsoft (250M users), Allen (AI homework grader) and now Zluri (AI usage tracking).">
     <meta name="author" content="Shubham Gatkal">
     <link rel="canonical" href="https://shubhamgatkal.com/">
-    <script>document.documentElement.classList.add('js');</script>
+    <script>(function(d){d.classList.add('js');var q=/[?&]light=([mnex])/.exec(location.search),h=new Date().getHours();d.dataset.light=q?q[1]:h>=5&&h<11?'m':h<16?'n':h<20?'e':'x';})(document.documentElement);</script>
 
     <meta property="og:type" content="profile">
     <meta property="og:site_name" content="Shubham Gatkal">
@@ -106,6 +106,8 @@
         Each row in a card is a <div class="bk"> with a big number (.num), a title (b) and a line.
       - Add an optional link inside a row with <a class="lk" href="...">Label →</a>.
     -->
+    <!-- Room light: leaf shadow (morning, evening), coffee ring (noon), lamp glow (night). Set from the visitor's local hour. Try ?light=m|n|e|x -->
+    <div class="room" aria-hidden="true"><div class="lt l-wash"></div><div class="lt l-dark"></div><div class="lt l-pool"></div><div class="lt l-ink"></div></div>
     <main class="page" id="page">
 
         <header class="top">
